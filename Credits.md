@@ -13,7 +13,7 @@ ePlanif use thid party components.
 **Author:** Yusuke Kamiyamane  
 
 # Nager.Date  
-**Project site:** [https://github.com/tinohager/Nager.Date](https://github.com/  tinohager/Nager.Date)  
+**Project site:** [https://github.com/tinohager/Nager.Date](https://github.com/tinohager/Nager.Date)  
 **Licence:** [Apache 2.0](http://www.apache.org/licenses/)  
 **Author:** Tino Hager  
 
