@@ -67,17 +67,35 @@ Tool now detect that current database is not up to date. Click on ***Upgrade dat
 
 ![](Images/install11.png)
 
-When database is updated to the latest version, you can click on ***Create account*** button. This will define the current windows user as ePlanif administrator.
+When database is updated to the latest version, enter service login and click on ***Create SQL login*** button. This will create an account into SQL server for ePlanif service
+
+![](Images/install12.png)
+
+> Note: This step is not mandatory if you want to configure SQL server by yourself.  
+> ePlanif service must belong to the following roles in order to work properly
+> * db_datareader
+> * db_datawriter
+> * db_procexecutor
+
+If operator is successful, a message box will pop up.
+
+![](Images/install13.png)
+
+Then you can enter a valid windows user name and click on ***Create account*** button. This will define this windows user as ePlanif administrator.
 
 ![](Images/install12.png)
 
 > Note: This step is necessary only during first installation. It is not needed when you upgrade an existing database
 
-## SQL configuration
+If operator is successful, a message box will pop up.
 
-To run properly, ePlanif service needs to access database. Access rights bellow are necessary for the service's account used during installation.
-* Read
-* Write
-* Execute
+![](Images/install14.png)
 
-
+# Client side components
+## Prerequisites
+ePlanif client requires the following softwares to run properly
+* Microsoft Windows (tested with Windows 7, 10, Windows 2012 server, but should work with any version or Windows) 
+* .net Framework 4.5.2 or above
+* Microsoft SQL CLR types
+* Microsoft report viewer runtime
+## Installation
