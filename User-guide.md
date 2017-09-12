@@ -30,14 +30,17 @@ For the moment, you don't have any view created, so programm invites you to crea
 
 ![](Images/userguide6.png)
 
-We will see how to create views in next chapters. Please note disconnect button: you can use it to close current connection.
+We will see how to create views in [next chapters](#define-employee-views). Please note disconnect button: you can use it to close current connection.
 
 ![](Images/userguide7.png)
 
-We will see how to create views in next chapters. 
+## ePlanif client overview
 
-## Toolbar and common commands
-A toolbar gives you access to quick commands
+ePlanif desktop application is composed of several parts. I will present this parts in the following chapters.
+
+### Toolbar
+Toolbar gives you access to quick commands
+
 ![](Images/userguide8.png)
 * a) Connect/Disconnect commands
 * b) Return to the current week
@@ -60,7 +63,71 @@ A toolbar gives you access to quick commands
 
 This commands will be detailled in next chapters
 
-Moreover, you will have to edit a lot of lists into ePlanif. So you will often have to use the following controls
+### Employees views
+
+Major part of the application is used by the views. An employee view display activities of a selected subset of employees.
+
+![](Images/userguide31.png)
+
+An employee view contains some usefull information:
+
+The topmost part of the view shows current week number followed by a list of days.
+
+![](Images/userguide32.png)
+
+>Note: You can display more than one week in a view, using buttons [f and g](#toolbar)
+
+On the left, you can see list of displayed employees. This list can be [customized per view](#define-employee-views)
+
+![](Images/userguide33.png)
+
+This list gives you some additional information about activities
+
+In the example bellow I can see that:
+* Homer worked 15 hours during the week
+* Homer is not allowed to work more than 15 hours (because it appears in red, see [Employees administration](#employees-administration))
+* Homer's activities are read only (lock icon)
+
+![](Images/userguide34.png)
+
+
+Center of the view shows actual activities. Let's focus on one cell:
+* Red exclamation mark indicates an error in the planning (here activities are overlapping)
+* Purple bullet indicates that there is one activity defined in [purple layer](#layers-administration), for the same employee at the same time
+* Yellow bullet indicates that there is one activity defined in [yellow layer](#layers-administration), for the same employee at the same time
+
+![](Images/userguide35.png)
+
+It is possible to swap layers using combo box in the tool box 
+
+![](Images/userguide36.png)
+
+If I swap to the purple layer the same cell renders this way:
+
+![](Images/userguide37.png)
+
+Now, I can see a gray bullet and the yellow bullet (corresponding to the different layers)
+
+> Note: Exclamation mark is still visible because there is a mistake into the gray layer
+
+You can see that every cell has a specific color. Cell's color is defined by the first activity of the cell. Is it very usefull to distinguish activities.
+
+![](Images/userguide38.png)
+
+### Activity type views
+
+Activity type views are quite the same as employees view, except they shows activities grouped by activity type instead of employees.
+
+![](Images/userguide39.png)
+
+On the left, you can see list of displayed activity types. This list can be [customized per view](#define-activity-type-views)
+
+![](Images/userguide40.png)
+
+Inside a cell, you can get additional informations. In the example below, I can see that Marje's activity is read only (lock icon), and Liza's activity is read-write. Selected activities appear highlighted in blue
+
+### List editing
+ePlanif client contains list to edit. So you will often have to use the following controls
 ![](Images/userguide8b.png)
 
 1. Add a new item into the list
@@ -276,3 +343,55 @@ In the right pane, click on the [add button](#toolbar-and-common-commands) in or
 ![](Images/userguide30.png)
 
 Click on the [remove button](#toolbar-and-common-commands) in order to remove selected activity type(s) from the view.
+
+## Managing activities
+### Selection handling
+You can select activities by clicking on them. You must hold ***control key*** for multi selection.
+
+![](Images/userguide42.png)
+
+>Note: You can click on row header to select full row, or on column header to selected full column
+
+When activities are selectde you can perform some actions:
+* Copy: Pressing ***Ctrl+C*** or using [button h](#toolbar) from toolbar
+* Cut: Pressing ***Ctrl+X*** or using [button i](#toolbar) from toolbar
+* Delete: Pressing ***Del*** or using [button k](#toolbar) from toolbar
+
+In order to paste activities, you must select a destination cell. 
+
+![](Images/userguide43.png)
+
+Selected cells appear highlighted in blue.
+
+Then you can press ***Ctrl+V*** or click on [button j](#toolbar) from toolbar
+
+### Create/Edit activities
+In order to edit an existing activities, select one or more activities, then click again on them. An edit window pops up.
+
+![](Images/userguide44.png)
+
+In case of multi selection, some fields appears grayed out. It is because the value if not the same for every selected items. Click on the pencil icon in order to select a common value for all of them.
+
+![](Images/userguide45.png)
+
+In order to create new activity select a cell, then click anywhere on this cell again.
+
+The same edit window will pop up. Click on ***OK*** button to validate creation, or on ***Cancel*** button.
+
+### Replicate activities
+It is possible to replicate some activities during a long period of time automatically. Select activities you want to replicate into the current view, then click on [button l](toolbar-and-common-commands)
+
+![](Images/userguide46.png)
+
+Select an ending date for replication, and choose if you want to skip public holydays. Then click on ***OK*** button to start replication.
+
+All selected activities will be copied until the selected date.
+
+### Bulk delete activities
+It is possible to bulk delete activities. Click on [button m](toolbar-and-common-commands)
+
+![](Images/userguide47.png)
+
+Select dates range and choose an employee. Then click on ***OK*** button to start.
+
+All employee's activities between selected dates will be deleted.
