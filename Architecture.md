@@ -13,7 +13,7 @@ ePlanif server hosts several components:
 * A microsoft SQL server in order to host application data and user preferences
 * Optionaly, a microsoft SQL reporting server in order to provide reporting functionalities
 
->Note: ePlanif can be tested in local/demo mode. See [Demo mode guide](Demo-mode-guide.md) for more details
+>Note: ePlanif can be tested in local/demo mode. See [Demo mode guide](./Demo-mode-guide) for more details
 
 # Flow matrix
 

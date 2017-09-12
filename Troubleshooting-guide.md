@@ -3,7 +3,7 @@ This page will help you to fix common issues
 ## Server side troubleshooting
 * Check into windows services that ***ePlanif server*** is running
 ![](Images/install8.png)
-* Look at user logon name, and check that this user is granted to connect to sql server. Check [installation guide](Installation-guide.md) for more details.
+* Look at user logon name, and check that this user is granted to connect to sql server. Check [installation guide](./Installation-guide) for more details.
 * Check that SQL service is running as well
 * From command line, run command: 
 
