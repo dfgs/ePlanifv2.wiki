@@ -147,7 +147,7 @@ Some items cannot be permanently deleted from ePlanif for audit reasons. This it
 > Note: A disabled item can be enabled again by clicking on the remove button
 
 ## ePlanif administration
-ePlanif administration can be done from  [administration window](#toolbar-and-common-commands). This includes:
+ePlanif administration can be done from  [administration window](#toolbar). This includes:
 * Global settings: For instance, definition of all employees in the company
 * Personal settings: For instance, user defined views
 
@@ -160,7 +160,7 @@ In this tab, you are able to create, rename or disable employees. Employees are 
 
 ![](Images/userguide10.png)
 
-Click on the [add button](#toolbar-and-common-commands) in order to create new employee
+Click on the [add button](#toolbar) in order to create new employee
 
 ![](Images/userguide11.png)
 
@@ -170,7 +170,7 @@ An employee is defined by the following fields:
 * Country: This is used by ePlanif to identify public holydays for this user
 * Max working hours by week: This is used by ePlanif to raise a visual alert when this employee works too many hours. When this field is empty, no alert will be raised.
 
-Click on the [remove button](#toolbar-and-common-commands) in order to disable selected employee(s).
+Click on the [remove button](#toolbar) in order to disable selected employee(s).
 > Note: You cannot delete an employee.
 
 ### Layers administration
@@ -183,7 +183,7 @@ Activities defined into this two layers will not show up together and will not i
 
 ![](Images/userguide12.png)
 
-Click on the [add button](#toolbar-and-common-commands) in order to create new layer
+Click on the [add button](#toolbar) in order to create new layer
 
 ![](Images/userguide13.png)
 
@@ -191,7 +191,7 @@ An layer is defined by the following fields:
 * Name
 * Color
 
-Click on the [remove button](#toolbar-and-common-commands) in order to disable selected layer(s).
+Click on the [remove button](#toolbar) in order to disable selected layer(s).
 > Note: You cannot delete a layer.
 
 ### Activity types administration
@@ -199,7 +199,7 @@ In this tab, you are able to create, rename or disable activity types. They are 
 
 ![](Images/userguide14.png)
 
-Click on the [add button](#toolbar-and-common-commands) in order to create new activity type.
+Click on the [add button](#toolbar) in order to create new activity type.
 
 ![](Images/userguide15.png)
 
@@ -210,7 +210,7 @@ An activity type is defined by the following fields:
 * Layer: This kind of activity will be visible only when the corresponding [layer](#layers-administration) is selected into the employee view
 * Minimum employees: This value is used by ePlanif to draw visual alerts when there is not enough resources allocated to this kind of activity. If this value is not filled, no alert will be raised
 
-Click on the [remove button](#toolbar-and-common-commands) in order to disable selected item(s).
+Click on the [remove button](#toolbar) in order to disable selected item(s).
 > Note: You cannot delete an activity type.
 
 ### Accounts administration
@@ -218,7 +218,7 @@ In this tab, you are able to create, rename or disable accounts. Accounts are us
 
 ![](Images/userguide16.png)
 
-Click on the [add button](#toolbar-and-common-commands) in order to create new account.
+Click on the [add button](#toolbar) in order to create new account.
 
 ![](Images/userguide17.png)
 
@@ -228,7 +228,7 @@ An account is defined by the following fields:
 * Profile: This is used to assign corresponding privileges to this user
 
 
-Click on the [remove button](#toolbar-and-common-commands) in order to disable selected account(s).
+Click on the [remove button](#toolbar) in order to disable selected account(s).
 > Note: You cannot delete an account. Take care of don't disabling your own account :scream:
 
 ### Groups administration
@@ -238,22 +238,22 @@ In this tab, you are able to create, rename or delete groups. Groups are used to
 
 > Note: Root group is a special group. It automatically contains all employees defined in the software
 
-In the left pane, select parent group, then click on the [add button](#toolbar-and-common-commands) in order to create new sub group.
+In the left pane, select parent group, then click on the [add button](#toolbar) in order to create new sub group.
 
 ![](Images/userguide19.png)
 
 A group is defined by his name only.
 
-Click on the [remove button](#toolbar-and-common-commands) in order to delete selected group(s).
+Click on the [remove button](#toolbar) in order to delete selected group(s).
 > Note: You cannot delete a group if it contains some employees. You cannot delete root group as well.
 
-In the right pane, click on the [add button](#toolbar-and-common-commands) in order to add members to the selected group.
+In the right pane, click on the [add button](#toolbar) in order to add members to the selected group.
 
 > Note: An employee can belong to several groups
 
 ![](Images/userguide20.png)
 
-Click on the [remove button](#toolbar-and-common-commands) in order to delete selected member(s).
+Click on the [remove button](#toolbar) in order to delete selected member(s).
 
 ### Profiles administration
 In this tab, you are able to create, rename or disable profiles. Profiles are used to set up application privileges and can be assigned to [accounts](#accounts-administration).
@@ -262,7 +262,7 @@ In this tab, you are able to create, rename or disable profiles. Profiles are us
 
 > Note: Administrator is a special privilege. It automatically has access to all employees defined in the software, and it cannot be disabled.
 
-In the left pane, click on the [add button](#toolbar-and-common-commands) in order to create new privilege.
+In the left pane, click on the [add button](#toolbar) in order to create new privilege.
 
 ![](Images/userguide22.png)
 
@@ -274,16 +274,16 @@ A privilege is defined by the following fields:
 * Can run reports: If this option is set, users will be able to run reports
 * Self write access: If this option is set, users will be able to schedule his own activity. This option needs to link [account](accounts-administration) to an employee in order to work
 
-Click on the [remove button](#toolbar-and-common-commands) in order to disable selected profile(s).
+Click on the [remove button](#toolbar) in order to disable selected profile(s).
 > Note: You cannot delete a profile.
 
-In the right pane, click on the [add button](#toolbar-and-common-commands) in order to add groups to the selected profile.
+In the right pane, click on the [add button](#toolbar) in order to add groups to the selected profile.
 
 ![](Images/userguide23.png)
 
-Click on the [remove button](#toolbar-and-common-commands) in order to remove selected group(s).
+Click on the [remove button](#toolbar) in order to remove selected group(s).
 
-Click on the [edit button](#toolbar-and-common-commands) in order to edit privileges associated to this group.
+Click on the [edit button](#toolbar) in order to edit privileges associated to this group.
 
 ![](Images/userguide24.png)
 
@@ -305,44 +305,44 @@ In this tab, you are able to create, rename or delete custom views. Views are pe
 
 ![](Images/userguide25.png)
 
-In the left pane, click on the [add button](#toolbar-and-common-commands) in order to create new view.
+In the left pane, click on the [add button](#toolbar) in order to create new view.
 
 ![](Images/userguide26.png)
 
 A view is defined by his name only.
 
-Click on the [remove button](#toolbar-and-common-commands) in order to delete selected view(s).
+Click on the [remove button](#toolbar) in order to delete selected view(s).
 > Note: You cannot delete a view if it contains some employees
 
-In the right pane, click on the [add button](#toolbar-and-common-commands) in order to add employees to the selected view.
+In the right pane, click on the [add button](#toolbar) in order to add employees to the selected view.
 
 > Note: An employee can belong to several views
 
 ![](Images/userguide27.png)
 
-Click on the [remove button](#toolbar-and-common-commands) in order to remove selected employee(s) from the view.
+Click on the [remove button](#toolbar) in order to remove selected employee(s) from the view.
 
 ### Define activity type views
 In this tab, you are able to create, rename or delete custom views. Views are personal and defined per account.
 
 ![](Images/userguide28.png)
 
-In the left pane, click on the [add button](#toolbar-and-common-commands) in order to create new view.
+In the left pane, click on the [add button](#toolbar) in order to create new view.
 
 ![](Images/userguide29.png)
 
 A view is defined by his name only.
 
-Click on the [remove button](#toolbar-and-common-commands) in order to delete selected view(s).
+Click on the [remove button](#toolbar) in order to delete selected view(s).
 > Note: You cannot delete a view if it contains some activity types
 
-In the right pane, click on the [add button](#toolbar-and-common-commands) in order to add activity types to the selected view.
+In the right pane, click on the [add button](#toolbar) in order to add activity types to the selected view.
 
 > Note: An activity type can belong to several views
 
 ![](Images/userguide30.png)
 
-Click on the [remove button](#toolbar-and-common-commands) in order to remove selected activity type(s) from the view.
+Click on the [remove button](#toolbar) in order to remove selected activity type(s) from the view.
 
 ## Managing activities
 ### Selection handling
@@ -379,7 +379,7 @@ In order to create new activity select a cell, then click anywhere on this cell 
 The same edit window will pop up. Click on ***OK*** button to validate creation, or on ***Cancel*** button.
 
 ### Replicate activities
-It is possible to replicate some activities during a long period of time automatically. Select activities you want to replicate into the current view, then click on [button l](toolbar-and-common-commands)
+It is possible to replicate some activities during a long period of time automatically. Select activities you want to replicate into the current view, then click on [button l](#toolbar)
 
 ![](Images/userguide46.png)
 
@@ -388,10 +388,40 @@ Select an ending date for replication, and choose if you want to skip public hol
 All selected activities will be copied until the selected date.
 
 ### Bulk delete activities
-It is possible to bulk delete activities. Click on [button m](toolbar-and-common-commands)
+It is possible to bulk delete activities. Click on [button m](#toolbar)
 
 ![](Images/userguide47.png)
 
 Select dates range and choose an employee. Then click on ***OK*** button to start.
 
 All employee's activities between selected dates will be deleted.
+
+### Search into activities
+It is possible to search project numbers of remedy references into activities. Click on [button n](#toolbar)
+
+![](Images/userguide48.png)
+
+Enter the value to search for. Then click on ***Find next*** button to find next occurence.
+
+If a matching item is found in the current view, it will be focused.
+
+>Note: You can press button several times to parse all matching items
+
+A popup window will raise when no more items are found.
+
+![](Images/userguide49.png)
+
+### Run reports
+ePlanif uses SQL reporting services in order to run reports. From the toolbar, select report you want to show ![](Images/userguide50.png) then click on the [button o](#toolbar)
+
+Report widow will pop up. Content of this window depends of the reports you have created into reporting server.
+
+>Note: ePlanif doesn't embed any report by default. You must create your own reports
+
+ePlanif read all availlable reports located into folder ***ePlanif_Reports***
+
+![](Images/userguide51.png)
+
+So you can place your custom reports here
+
+![](Images/userguide52.png)
