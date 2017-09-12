@@ -3,10 +3,10 @@
 This wiki will guide you with installation instructions, configuration guide and 
 so on...
 
-[Presentation](./Presentation.md)  
-[Architecture](./Architecture.md)  
-[Demo mode guide](./Demo-mode-guide.md) 
-[Installation guide](./Installation-guide.md)  
-[User guide](./User-guide.md)  
-[Troubleshooting guide](./Troubleshooting-guide.md)  
-[Credits](./Credits.md)  
+[Presentation](./Presentation)  
+[Architecture](./Architecture)  
+[Demo mode guide](./Demo-mode-guide)  
+[Installation guide](./Installation-guide)  
+[User guide](./User-guide)  
+[Troubleshooting guide](./Troubleshooting-guide)  
+[Credits](./Credits)  
