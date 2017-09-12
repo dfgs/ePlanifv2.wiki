@@ -6,6 +6,6 @@ so on...
 [Presentation](./Presentation)  
 [Architecture](./Architecture)  
 [Installation guide](./Installation-guide)  
-[Configuration guide](./Configuration-guide)  
+[User guide](./User-guide)  
 [Troubleshooting guide](./Troubleshooting-guide)  
 [Credits](./Credits)  

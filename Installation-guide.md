@@ -99,3 +99,26 @@ ePlanif client requires the following softwares to run properly
 * Microsoft SQL CLR types
 * Microsoft report viewer runtime
 ## Installation
+Go to the package installation folder and run ***ePlanifSetup.msi***
+
+![](Images/installclient1.png)
+
+Wait for the installer to start, then click on the ***Next*** button
+
+![](Images/installclient2.png)
+
+Select installation folder, then click on the ***Next*** button
+
+![](Images/installclient3.png)
+
+Click on the ***Next*** button to start installation
+
+![](Images/installclient4.png)
+
+Please wait during installation process
+
+![](Images/installclient5.png)
+
+Click on the ***Close*** button to finish installation
+
+![](Images/installclient6.png)
