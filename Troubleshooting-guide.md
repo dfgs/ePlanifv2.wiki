@@ -29,4 +29,4 @@ Replace ***my_server_ip*** by the IP adress of your server. This command should 
   
   Check into the bottom panel, any error message.
   ## It is still not working !
-  Open an issue on github project's page, or send me an email (including server logs and a detailled description of the issue) at [dfgs83@gmail.com](mailto:dfgs83@gmail.com)
+  Open an issue on github project's page, or send me an email (including server logs and a detailled description of the issue) at [ePlanif.software@gmail.com](mailto:ePlanif.software@gmail.com)
