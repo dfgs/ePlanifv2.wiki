@@ -63,13 +63,17 @@ Tool should not detect any database yet. Click on ***Create database*** in order
 
 ![](Images/install10.png)
 
-Tool now detect that current database is not up to date. Click on ***Upgrade database*** button
+Tool must create database schema. Click on ***Create schema*** in order to create it
 
 ![](Images/install11.png)
 
-When database is updated to the latest version, enter service login and click on ***Create SQL login*** button. This will create an account into SQL server for ePlanif service
+Tool now detect that current database is not up to date. Click on ***Upgrade database*** button
 
 ![](Images/install12.png)
+
+When database is updated to the latest version, enter service login and click on ***Create SQL login*** button. This will create an account into SQL server for ePlanif service
+
+![](Images/install13.png)
 
 > Note: This step is not mandatory if you want to configure SQL server by yourself.  
 > ePlanif service must belong to the following roles in order to work properly
@@ -77,19 +81,15 @@ When database is updated to the latest version, enter service login and click on
 > * db_datawriter
 > * db_procexecutor
 
-If operator is successful, a message box will pop up.
+If operation is successful, a message box will pop up.
 
-![](Images/install13.png)
+![](Images/install14.png)
 
 Then you can enter a valid windows user name and click on ***Create account*** button. This will define this windows user as ePlanif administrator.
 
-![](Images/install12.png)
+![](Images/install15.png)
 
 > Note: This step is necessary only during first installation. It is not needed when you upgrade an existing database
-
-If operator is successful, a message box will pop up.
-
-![](Images/install14.png)
 
 # Client side components
 ## Prerequisites
