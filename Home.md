@@ -8,5 +8,6 @@ so on...
 [Demo mode guide](./Demo-mode-guide)  
 [Installation guide](./Installation-guide)  
 [User guide](./User-guide)  
+[Web service guide](./Web-service-guide)  
 [Troubleshooting guide](./Troubleshooting-guide)  
 [Credits](./Credits)  
