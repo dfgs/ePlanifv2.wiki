@@ -1,8 +1,64 @@
 # IePlanifService
 **Defined in assembly**: ePlanifServerLib, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null  
 **Namespace**: ePlanifServerLib  
-**Summary:**  
+## Summary
 ePlanif main contract
+## Methods  
+1. [GetEmployeesAsync](#GetEmployeesAsync)
+1. [CreateEmployeeAsync](#CreateEmployeeAsync)
+1. [UpdateEmployeeAsync](#UpdateEmployeeAsync)
+1. [GetPhotosAsync](#GetPhotosAsync)
+1. [CreatePhotoAsync](#CreatePhotoAsync)
+1. [UpdatePhotoAsync](#UpdatePhotoAsync)
+1. [DeletePhotoAsync](#DeletePhotoAsync)
+1. [GetActivityTypesAsync](#GetActivityTypesAsync)
+1. [CreateActivityTypeAsync](#CreateActivityTypeAsync)
+1. [UpdateActivityTypeAsync](#UpdateActivityTypeAsync)
+1. [GetProfilesAsync](#GetProfilesAsync)
+1. [CreateProfileAsync](#CreateProfileAsync)
+1. [UpdateProfileAsync](#UpdateProfileAsync)
+1. [GetActivitiesAsync](#GetActivitiesAsync)
+1. [CreateActivityAsync](#CreateActivityAsync)
+1. [UpdateActivityAsync](#UpdateActivityAsync)
+1. [DeleteActivityAsync](#DeleteActivityAsync)
+1. [BulkDeleteActivitiesAsync](#BulkDeleteActivitiesAsync)
+1. [GetGroupMembersAsync](#GetGroupMembersAsync)
+1. [CreateGroupMemberAsync](#CreateGroupMemberAsync)
+1. [DeleteGroupMemberAsync](#DeleteGroupMemberAsync)
+1. [GetGrantsAsync](#GetGrantsAsync)
+1. [CreateGrantAsync](#CreateGrantAsync)
+1. [DeleteGrantAsync](#DeleteGrantAsync)
+1. [UpdateGrantAsync](#UpdateGrantAsync)
+1. [GetGroupsAsync](#GetGroupsAsync)
+1. [CreateGroupAsync](#CreateGroupAsync)
+1. [DeleteGroupAsync](#DeleteGroupAsync)
+1. [UpdateGroupAsync](#UpdateGroupAsync)
+1. [GetAccountsAsync](#GetAccountsAsync)
+1. [CreateAccountAsync](#CreateAccountAsync)
+1. [UpdateAccountAsync](#UpdateAccountAsync)
+1. [GetCurrentAccountAsync](#GetCurrentAccountAsync)
+1. [GetCurrentProfileAsync](#GetCurrentProfileAsync)
+1. [GetOptionAsync](#GetOptionAsync)
+1. [UpdateOptionAsync](#UpdateOptionAsync)
+1. [GetLayersAsync](#GetLayersAsync)
+1. [CreateLayerAsync](#CreateLayerAsync)
+1. [UpdateLayerAsync](#UpdateLayerAsync)
+1. [GetEmployeeViewsAsync](#GetEmployeeViewsAsync)
+1. [CreateEmployeeViewAsync](#CreateEmployeeViewAsync)
+1. [DeleteEmployeeViewAsync](#DeleteEmployeeViewAsync)
+1. [UpdateEmployeeViewAsync](#UpdateEmployeeViewAsync)
+1. [GetActivityTypeViewsAsync](#GetActivityTypeViewsAsync)
+1. [CreateActivityTypeViewAsync](#CreateActivityTypeViewAsync)
+1. [DeleteActivityTypeViewAsync](#DeleteActivityTypeViewAsync)
+1. [UpdateActivityTypeViewAsync](#UpdateActivityTypeViewAsync)
+1. [GetEmployeeViewMembersAsync](#GetEmployeeViewMembersAsync)
+1. [CreateEmployeeViewMemberAsync](#CreateEmployeeViewMemberAsync)
+1. [DeleteEmployeeViewMemberAsync](#DeleteEmployeeViewMemberAsync)
+1. [GetActivityTypeViewMembersAsync](#GetActivityTypeViewMembersAsync)
+1. [CreateActivityTypeViewMemberAsync](#CreateActivityTypeViewMemberAsync)
+1. [DeleteActivityTypeViewMemberAsync](#DeleteActivityTypeViewMemberAsync)
+1. [HasWriteAccessToEmployeeAsync](#HasWriteAccessToEmployeeAsync)
+1. [HasWriteAccessToActivityAsync](#HasWriteAccessToActivityAsync)
 # GetEmployeesAsync
 ## Syntax
 ```csharp
@@ -22,7 +78,7 @@ Task<int> CreateEmployeeAsync(Employee Item)
 ## Summary
 Create a new employee
 ## Parameters
-* Item: Employee you want to create
+* _Item_: Employee you want to create
 ## Returns
 Unique ID of the created employee, or -1 in case of failure
 # UpdateEmployeeAsync
@@ -33,7 +89,7 @@ Task<bool> UpdateEmployeeAsync(Employee Item)
 ## Summary
 Update an existing employee
 ## Parameters
-* Item: Employee you want to update. EmployeeID value must be set
+* _Item_: Employee you want to update. EmployeeID value must be set
 ## Returns
 True in case of success, or false in case of failure
 # GetPhotosAsync
@@ -44,7 +100,7 @@ Task<IEnumerable<Photo>> GetPhotosAsync(int EmployeeID)
 ## Summary
 Returns a list of photos of a given employee
 ## Parameters
-* EmployeeID: Unique employee's ID
+* _EmployeeID_: Unique employee's ID
 ## Returns
 An enumeration of photos, or null in case of error
 # CreatePhotoAsync
@@ -55,7 +111,7 @@ Task<int> CreatePhotoAsync(Photo Item)
 ## Summary
 Create a new photo
 ## Parameters
-* Item: Photo you want to create
+* _Item_: Photo you want to create
 ## Returns
 Unique ID of the created photo, or -1 in case of failure
 # UpdatePhotoAsync
@@ -66,7 +122,7 @@ Task<bool> UpdatePhotoAsync(Photo Item)
 ## Summary
 Update an existing photo
 ## Parameters
-* Item: Photo you want to update. PhotoID value must be set
+* _Item_: Photo you want to update. PhotoID value must be set
 ## Returns
 True in case of success, or false in case of failure
 # DeletePhotoAsync
@@ -77,7 +133,7 @@ Task<bool> DeletePhotoAsync(int ItemID)
 ## Summary
 Delete an existing photo
 ## Parameters
-* ItemID: Photo's unique ID
+* _ItemID_: Photo's unique ID
 ## Returns
 True in case of success, or false in case of failure
 # GetActivityTypesAsync
@@ -99,7 +155,7 @@ Task<int> CreateActivityTypeAsync(ActivityType Item)
 ## Summary
 Create a new activity type
 ## Parameters
-* Item: Activity type you want to create
+* _Item_: Activity type you want to create
 ## Returns
 Unique ID of the created activity type, or -1 in case of failure
 # UpdateActivityTypeAsync
@@ -110,7 +166,7 @@ Task<bool> UpdateActivityTypeAsync(ActivityType Item)
 ## Summary
 Update an existing activity type
 ## Parameters
-* Item: Activity type you want to update. ActivityTypeID value must be set
+* _Item_: Activity type you want to update. ActivityTypeID value must be set
 ## Returns
 True in case of success, or false in case of failure
 # GetProfilesAsync
@@ -132,7 +188,7 @@ Task<int> CreateProfileAsync(Profile Item)
 ## Summary
 Create a new profile
 ## Parameters
-* Item: Profile you want to create
+* _Item_: Profile you want to create
 ## Returns
 Unique ID of the created profile, or -1 in case of failure
 # UpdateProfileAsync
@@ -143,7 +199,7 @@ Task<bool> UpdateProfileAsync(Profile Item)
 ## Summary
 Update an existing profile
 ## Parameters
-* Item: Profile you want to update. ProfileID value must be set
+* _Item_: Profile you want to update. ProfileID value must be set
 ## Returns
 True in case of success, or false in case of failure
 # GetActivitiesAsync
@@ -154,7 +210,7 @@ Task<IEnumerable<Activity>> GetActivitiesAsync(DateTime Date)
 ## Summary
 Returns a list of activities
 ## Parameters
-* Date: DateTime
+* _Date_: DateTime
 ## Returns
 An enumeration of activities, or null in case of error
 # CreateActivityAsync
@@ -165,7 +221,7 @@ Task<int> CreateActivityAsync(Activity Item)
 ## Summary
 Create a new activity
 ## Parameters
-* Item: Activity you want to create
+* _Item_: Activity you want to create
 ## Returns
 Unique ID of the created activity, or -1 in case of failure
 # UpdateActivityAsync
@@ -176,7 +232,7 @@ Task<bool> UpdateActivityAsync(Activity Item)
 ## Summary
 Update an existing activity
 ## Parameters
-* Item: Activity you want to update. ActivityID value must be set
+* _Item_: Activity you want to update. ActivityID value must be set
 ## Returns
 True in case of success, or false in case of failure
 # DeleteActivityAsync
@@ -187,7 +243,7 @@ Task<bool> DeleteActivityAsync(int ItemID)
 ## Summary
 Delete an existing activity
 ## Parameters
-* ItemID: Activity's unique ID
+* _ItemID_: Activity's unique ID
 ## Returns
 True in case of success, or false in case of failure
 # BulkDeleteActivitiesAsync
@@ -198,9 +254,9 @@ Task<bool> BulkDeleteActivitiesAsync(DateTime StartDate, DateTime EndDate, int E
 ## Summary
 Bulk delete activities between given dates, for the specified employee
 ## Parameters
-* StartDate: Delete from this date
-* EndDate: Delete to this date
-* EmployeeID: Unique employee's ID
+* _StartDate_: Delete from this date
+* _EndDate_: Delete to this date
+* _EmployeeID_: Unique employee's ID
 ## Returns
 True in case of success, or false in case of failure
 # GetGroupMembersAsync
@@ -211,7 +267,7 @@ Task<IEnumerable<GroupMember>> GetGroupMembersAsync(int GroupID)
 ## Summary
 Returns a list of group members
 ## Parameters
-* GroupID: Unique ID of the group
+* _GroupID_: Unique ID of the group
 ## Returns
 An enumeration of group members, or null in case of error
 # CreateGroupMemberAsync
@@ -222,7 +278,7 @@ Task<int> CreateGroupMemberAsync(GroupMember Item)
 ## Summary
 Create a new group member
 ## Parameters
-* Item: Group member you want to create
+* _Item_: Group member you want to create
 ## Returns
 Unique ID of the created group member, or -1 in case of failure
 # DeleteGroupMemberAsync
@@ -233,7 +289,7 @@ Task<bool> DeleteGroupMemberAsync(int ItemID)
 ## Summary
 Delete an existing group member
 ## Parameters
-* ItemID: Group member's unique ID
+* _ItemID_: Group member's unique ID
 ## Returns
 True in case of success, or false in case of failure
 # GetGrantsAsync
@@ -244,7 +300,7 @@ Task<IEnumerable<Grant>> GetGrantsAsync(int ProfileID)
 ## Summary
 Returns a list of profile grants
 ## Parameters
-* ProfileID: int
+* _ProfileID_: int
 ## Returns
 An enumeration of profile grants, or null in case of error
 # CreateGrantAsync
@@ -255,7 +311,7 @@ Task<int> CreateGrantAsync(Grant Item)
 ## Summary
 Create a new grant
 ## Parameters
-* Item: Grant you want to create
+* _Item_: Grant you want to create
 ## Returns
 Unique ID of the created grant, or -1 in case of failure
 # DeleteGrantAsync
@@ -266,7 +322,7 @@ Task<bool> DeleteGrantAsync(int ItemID)
 ## Summary
 Delete an existing grant
 ## Parameters
-* ItemID: Grant's unique ID
+* _ItemID_: Grant's unique ID
 ## Returns
 True in case of success, or false in case of failure
 # UpdateGrantAsync
@@ -277,7 +333,7 @@ Task<bool> UpdateGrantAsync(Grant Item)
 ## Summary
 Update an existing grant
 ## Parameters
-* Item: Grant you want to update. GrantID value must be set
+* _Item_: Grant you want to update. GrantID value must be set
 ## Returns
 True in case of success, or false in case of failure
 # GetGroupsAsync
@@ -299,7 +355,7 @@ Task<int> CreateGroupAsync(Group Item)
 ## Summary
 Create a new group
 ## Parameters
-* Item: Group you want to create
+* _Item_: Group you want to create
 ## Returns
 Unique ID of the created group, or -1 in case of failure
 # DeleteGroupAsync
@@ -310,7 +366,7 @@ Task<bool> DeleteGroupAsync(int ItemID)
 ## Summary
 Delete an existing group
 ## Parameters
-* ItemID: Group's unique ID
+* _ItemID_: Group's unique ID
 ## Returns
 True in case of success, or false in case of failure
 # UpdateGroupAsync
@@ -321,7 +377,7 @@ Task<bool> UpdateGroupAsync(Group Item)
 ## Summary
 Update an existing group
 ## Parameters
-* Item: Group you want to update. GroupID value must be set
+* _Item_: Group you want to update. GroupID value must be set
 ## Returns
 True in case of success, or false in case of failure
 # GetAccountsAsync
@@ -343,7 +399,7 @@ Task<int> CreateAccountAsync(Account Item)
 ## Summary
 Create a new account
 ## Parameters
-* Item: Account you want to create
+* _Item_: Account you want to create
 ## Returns
 Unique ID of the created account, or -1 in case of failure
 # UpdateAccountAsync
@@ -354,7 +410,7 @@ Task<bool> UpdateAccountAsync(Account Item)
 ## Summary
 Update an existing account
 ## Parameters
-* Item: Account you want to update. AccountID value must be set
+* _Item_: Account you want to update. AccountID value must be set
 ## Returns
 True in case of success, or false in case of failure
 # GetCurrentAccountAsync
@@ -398,7 +454,7 @@ Task<bool> UpdateOptionAsync(Option Option)
 ## Summary
 Update an existing option
 ## Parameters
-* Option: Option
+* _Option_: Option
 ## Returns
 True in case of success, or false in case of failure
 # GetLayersAsync
@@ -420,7 +476,7 @@ Task<int> CreateLayerAsync(Layer Item)
 ## Summary
 Create a new layer
 ## Parameters
-* Item: Layer you want to create
+* _Item_: Layer you want to create
 ## Returns
 Unique ID of the created layer, or -1 in case of failure
 # UpdateLayerAsync
@@ -431,7 +487,7 @@ Task<bool> UpdateLayerAsync(Layer Item)
 ## Summary
 Update an existing layer
 ## Parameters
-* Item: Layer you want to update. LayerID value must be set
+* _Item_: Layer you want to update. LayerID value must be set
 ## Returns
 True in case of success, or false in case of failure
 # GetEmployeeViewsAsync
@@ -453,7 +509,7 @@ Task<int> CreateEmployeeViewAsync(EmployeeView Item)
 ## Summary
 Create a new employee view
 ## Parameters
-* Item: Employee view you want to create
+* _Item_: Employee view you want to create
 ## Returns
 Unique ID of the created employee view, or -1 in case of failure
 # DeleteEmployeeViewAsync
@@ -464,7 +520,7 @@ Task<bool> DeleteEmployeeViewAsync(int ItemID)
 ## Summary
 Delete an existing employee view
 ## Parameters
-* ItemID: Employee view's unique ID
+* _ItemID_: Employee view's unique ID
 ## Returns
 True in case of success, or false in case of failure
 # UpdateEmployeeViewAsync
@@ -475,7 +531,7 @@ Task<bool> UpdateEmployeeViewAsync(EmployeeView Item)
 ## Summary
 Update an existing employee view
 ## Parameters
-* Item: Employee view you want to update. EmployeeViewID value must be set
+* _Item_: Employee view you want to update. EmployeeViewID value must be set
 ## Returns
 True in case of success, or false in case of failure
 # GetActivityTypeViewsAsync
@@ -497,7 +553,7 @@ Task<int> CreateActivityTypeViewAsync(ActivityTypeView Item)
 ## Summary
 Create a new activity type view
 ## Parameters
-* Item: Activity type view you want to create
+* _Item_: Activity type view you want to create
 ## Returns
 Unique ID of the created activity type view, or -1 in case of failure
 # DeleteActivityTypeViewAsync
@@ -508,7 +564,7 @@ Task<bool> DeleteActivityTypeViewAsync(int ItemID)
 ## Summary
 Delete an existing activity type
 ## Parameters
-* ItemID: Activity type's unique ID
+* _ItemID_: Activity type's unique ID
 ## Returns
 True in case of success, or false in case of failure
 # UpdateActivityTypeViewAsync
@@ -519,7 +575,7 @@ Task<bool> UpdateActivityTypeViewAsync(ActivityTypeView Item)
 ## Summary
 Update an existing activity type view
 ## Parameters
-* Item: Activity type view you want to update. ActivityTypeViewID value must be set
+* _Item_: Activity type view you want to update. ActivityTypeViewID value must be set
 ## Returns
 True in case of success, or false in case of failure
 # GetEmployeeViewMembersAsync
@@ -530,7 +586,7 @@ Task<IEnumerable<EmployeeViewMember>> GetEmployeeViewMembersAsync(int ViewID)
 ## Summary
 Returns a list of employee view members
 ## Parameters
-* ViewID: Unique ID of the view
+* _ViewID_: Unique ID of the view
 ## Returns
 An enumeration of employee view members, or null in case of error
 # CreateEmployeeViewMemberAsync
@@ -541,7 +597,7 @@ Task<int> CreateEmployeeViewMemberAsync(EmployeeViewMember Item)
 ## Summary
 Create a new employee view member
 ## Parameters
-* Item: Employee view member you want to create
+* _Item_: Employee view member you want to create
 ## Returns
 Unique ID of the created employee view member, or -1 in case of failure
 # DeleteEmployeeViewMemberAsync
@@ -552,7 +608,7 @@ Task<bool> DeleteEmployeeViewMemberAsync(int ItemID)
 ## Summary
 Delete an existing employee view
 ## Parameters
-* ItemID: Employee view's unique ID
+* _ItemID_: Employee view's unique ID
 ## Returns
 True in case of success, or false in case of failure
 # GetActivityTypeViewMembersAsync
@@ -563,7 +619,7 @@ Task<IEnumerable<ActivityTypeViewMember>> GetActivityTypeViewMembersAsync(int Vi
 ## Summary
 Returns a list of activity type view members
 ## Parameters
-* ViewID: Unique ID of the view
+* _ViewID_: Unique ID of the view
 ## Returns
 An enumeration of activity type view members, or null in case of error
 # CreateActivityTypeViewMemberAsync
@@ -574,7 +630,7 @@ Task<int> CreateActivityTypeViewMemberAsync(ActivityTypeViewMember Item)
 ## Summary
 Create a new activity type view member
 ## Parameters
-* Item: Activity type view member you want to create
+* _Item_: Activity type view member you want to create
 ## Returns
 Unique ID of the created activity type view member, or -1 in case of failure
 # DeleteActivityTypeViewMemberAsync
@@ -585,5 +641,28 @@ Task<bool> DeleteActivityTypeViewMemberAsync(int ItemID)
 ## Summary
 Delete an existing activity type view
 ## Parameters
-* ItemID: Activity type view's unique ID
+* _ItemID_: Activity type view's unique ID
 ## Returns
+True in case of success, or false in case of failure
+# HasWriteAccessToEmployeeAsync
+## Syntax
+```csharp
+Task<bool> HasWriteAccessToEmployeeAsync(int EmployeeID)
+```
+## Summary
+Indicates if current account has write access to the given employee
+## Parameters
+* _EmployeeID_: Unique ID of the employee
+## Returns
+True if current account has write access, False otherwise
+# HasWriteAccessToActivityAsync
+## Syntax
+```csharp
+Task<bool> HasWriteAccessToActivityAsync(int ActivityID)
+```
+## Summary
+Indicates if current account has write access to the given activity type
+## Parameters
+* _ActivityID_: int
+## Returns
+True if current account has write access, False otherwise
