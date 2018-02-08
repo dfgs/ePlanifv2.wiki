@@ -21,3 +21,8 @@ ePlanif use thid party components.
 **Project site:** [https://github.com/xceedsoftware/wpftoolkit](https://github.com/xceedsoftware/wpftoolkit)  
 **Licence:** [Microsoft Public License](https://github.com/xceedsoftware/wpftoolkit/blob/master/license.md)  
 **Author:** xceedsoftware  
+
+# ClosedXML  
+**Project site:** [https://github.com/ClosedXML/ClosedXML](https://github.com/ClosedXML/ClosedXML)  
+**Licence:** [MIT License](https://github.com/ClosedXML/ClosedXML/blob/develop/LICENSE)  
+**Author:** ClosedXML 
