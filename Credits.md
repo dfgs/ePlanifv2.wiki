@@ -26,3 +26,8 @@ ePlanif use thid party components.
 **Project site:** [https://github.com/ClosedXML/ClosedXML](https://github.com/ClosedXML/ClosedXML)  
 **Licence:** [MIT License](https://github.com/ClosedXML/ClosedXML/blob/develop/LICENSE)  
 **Author:** ClosedXML 
+
+# NetDiff  
+**Project site:** [https://github.com/skanmera/NetDiff](https://github.com/skanmera/NetDiff)  
+**Licence:** [MIT License](https://opensource.org/licenses/MIT)  
+**Author:** skanmera
